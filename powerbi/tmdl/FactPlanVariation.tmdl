@@ -1,0 +1,36 @@
+table FactPlanVariation
+	lineageTag: 11111111-2222-3333-4444-555555555501
+
+	measure 'Plan Drift V1 to V2 %' =
+		VAR PlanV1 = SUM(FactPlanVariation[PlanV1Qty])
+		VAR PlanV2 = SUM(FactPlanVariation[PlanV2Qty])
+		RETURN
+		DIVIDE(PlanV2 - PlanV1, PlanV1, 0)
+		formatString: 0.0%;-0.0%;0.0%
+
+	measure 'Execution vs Revised Plan %' =
+		VAR PlanV2 = SUM(FactPlanVariation[PlanV2Qty])
+		VAR ActualQty = SUM(FactPlanVariation[ActualQty])
+		RETURN
+		DIVIDE(ActualQty, PlanV2, 0)
+		formatString: 0.0%
+
+	column YearMonth
+		dataType: string
+		sourceColumn: year_month
+
+	column RegionCode
+		dataType: string
+		sourceColumn: region_code
+
+	column PlanV1Qty
+		dataType: double
+		sourceColumn: plan_v1_qty
+
+	column PlanV2Qty
+		dataType: double
+		sourceColumn: plan_v2_qty
+
+	column ActualQty
+		dataType: double
+		sourceColumn: actual_qty

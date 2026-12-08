@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030814"/>
+      <stop offset="100%" stop-color="#0a1c38"/>
+    </linearGradient>
+    <linearGradient id="acc4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="440" rx="14" fill="url(#bg4)"/>
+  <g font-family="'Segoe UI', Roboto, sans-serif">
+    <text x="600" y="44" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">LeanPlanner — S&amp;OP Plan Variation &amp; Inventory Waterfall Engine</text>
+    <text x="600" y="68" font-size="12" fill="#38bdf8" text-anchor="middle" letter-spacing="1.4">PLAN VERSIONS (P1 → P2 → ACTUAL) • WATERFALL RECONCILIATION • PBIP/TMDL READY • 100% SYNTHETIC DATA</text>
+    <g transform="translate(50, 108)">
+      <rect width="245" height="190" rx="12" fill="#0b1c33" stroke="#38bdf8" stroke-width="1.4"/>
+      <text x="122" y="34" font-size="14" font-weight="800" fill="#00e5ff" text-anchor="middle">1. Plan Snapshots</text>
+      <text x="122" y="66" font-size="12" fill="#e2e8f0" text-anchor="middle">Baseline Plan (V1)</text>
+      <text x="122" y="92" font-size="12" fill="#e2e8f0" text-anchor="middle">Revised S&amp;OP Plan (V2)</text>
+      <text x="122" y="118" font-size="12" fill="#e2e8f0" text-anchor="middle">Actual Consumption</text>
+      <text x="122" y="156" font-size="11" fill="#34d399" text-anchor="middle">Cycle-over-Cycle Delta</text>
+    </g>
+    <path d="M 295 203 L 335 203" stroke="#00e5ff" stroke-width="2"/>
+    <g transform="translate(335, 108)">
+      <rect width="245" height="190" rx="12" fill="#0b1c33" stroke="#38bdf8" stroke-width="1.4"/>
+      <text x="122" y="34" font-size="14" font-weight="800" fill="#00e5ff" text-anchor="middle">2. Waterfall Balance</text>
+      <text x="122" y="66" font-size="12" fill="#e2e8f0" text-anchor="middle">Opening Stock</text>
+      <text x="122" y="92" font-size="12" fill="#e2e8f0" text-anchor="middle">+ Inbound Receipts</text>
+      <text x="122" y="118" font-size="12" fill="#e2e8f0" text-anchor="middle">- Actual Consumption</text>
+      <text x="122" y="156" font-size="11" fill="#fbbf24" text-anchor="middle">= Closing Balance Audit</text>
+    </g>
+    <path d="M 580 203 L 620 203" stroke="#00e5ff" stroke-width="2"/>
+    <g transform="translate(620, 108)">
+      <rect width="245" height="190" rx="12" fill="#0b1c33" stroke="#38bdf8" stroke-width="1.4"/>
+      <text x="122" y="34" font-size="14" font-weight="800" fill="#00e5ff" text-anchor="middle">3. ANSI SQL &amp; TMDL</text>
+      <text x="122" y="66" font-size="12" fill="#e2e8f0" text-anchor="middle">Star Schema Views</text>
+      <text x="122" y="92" font-size="12" fill="#e2e8f0" text-anchor="middle">TMDL Semantic Table</text>
+      <text x="122" y="118" font-size="12" fill="#e2e8f0" text-anchor="middle">DAX VAR/DIVIDE KPIs</text>
+      <text x="122" y="156" font-size="11" fill="#34d399" text-anchor="middle">Git-Friendly BI Code</text>
+    </g>
+    <path d="M 865 203 L 905 203" stroke="#00e5ff" stroke-width="2"/>
+    <g transform="translate(905, 108)">
+      <rect width="245" height="190" rx="12" fill="#0b1c33" stroke="#10b981" stroke-width="1.5"/>
+      <text x="122" y="34" font-size="14" font-weight="800" fill="#34d399" text-anchor="middle">4. Executive Output</text>
+      <text x="122" y="66" font-size="12" fill="#e2e8f0" text-anchor="middle">Plan Drift Alerts</text>
+      <text x="122" y="92" font-size="12" fill="#e2e8f0" text-anchor="middle">Zero-Leakage Audit</text>
+      <text x="122" y="118" font-size="12" fill="#e2e8f0" text-anchor="middle">S&amp;OP Consensus View</text>
+      <text x="122" y="156" font-size="11" fill="#38bdf8" text-anchor="middle">Automated Unit Tests</text>
+    </g>
+    <text x="600" y="395" font-size="11.5" fill="#94a3b8" text-anchor="middle">LeanPlanner S&amp;OP Analytics — Sanitized Open Portfolio Architecture (100% Synthetic Data)</text>
+  </g>
+</svg>
